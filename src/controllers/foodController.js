@@ -140,7 +140,7 @@ export const update = async (req, res) => {
         });
 
         res.json({
-            message: `O registro "${data.nome}" foi atualizado com sucesso!`,
+            message: `O registro "${data.name}" foi atualizado com sucesso!`,
             data,
         });
     } catch (error) {
